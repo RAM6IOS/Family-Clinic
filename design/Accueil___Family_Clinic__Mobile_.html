@@ -1,0 +1,302 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accueil Mobile — Family Clinic | Cabinet Médical Dr Messad</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b64aaa9534bd1c50===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-turquoise': '#00A8B5',
+        'brand-charcoal': '#4E5A5E',
+        'brand-turquoise-soft': '#CAF9FF',
+        'brand-turquoise-tint': '#F5FEFF',
+        'success': '#137333',
+        'on-success': '#FFFFFF',
+        'warning': '#B06000',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#006971',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#00A8B5',
+        'light-on-primary-container': '#00363B',
+        'light-secondary': '#4E5A5E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D8E5E9',
+        'light-on-secondary-container': '#273236',
+        'light-tertiary': '#934B08',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDCC6',
+        'light-on-tertiary-container': '#4F2500',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#171D1D',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E4E9EA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5FAFB',
+        'light-surface-container': '#EFF5F5',
+        'light-surface-container-high': '#E9EFEF',
+        'light-surface-container-highest': '#DEE3E4',
+        'light-on-surface': '#171D1D',
+        'light-surface-variant': '#D8E5E7',
+        'light-on-surface-variant': '#3D494A',
+        'light-outline': '#6D797B',
+        'light-outline-variant': '#D8E5E7',
+        'light-inverse-surface': '#2C3132',
+        'light-inverse-on-surface': '#ECF2F2',
+        'light-inverse-primary': '#59D8E5',
+        'dark-primary': '#59D8E5',
+        'dark-on-primary': '#00363B',
+        'dark-primary-container': '#00A8B5',
+        'dark-on-primary-container': '#00363B',
+        'dark-secondary': '#BCC9CD',
+        'dark-on-secondary': '#273236',
+        'dark-secondary-container': '#3D494D',
+        'dark-on-secondary-container': '#D8E5E9',
+        'dark-tertiary': '#FFB784',
+        'dark-on-tertiary': '#4F2500',
+        'dark-tertiary-container': '#713700',
+        'dark-on-tertiary-container': '#FFDCC6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1415',
+        'dark-on-background': '#DEE3E4',
+        'dark-surface': '#0F1415',
+        'dark-surface-dim': '#090F10',
+        'dark-surface-bright': '#343A3B',
+        'dark-surface-container-lowest': '#090F10',
+        'dark-surface-container-low': '#171D1D',
+        'dark-surface-container': '#1B2121',
+        'dark-surface-container-high': '#252B2C',
+        'dark-surface-container-highest': '#303637',
+        'dark-on-surface': '#DEE3E4',
+        'dark-surface-variant': '#3D494A',
+        'dark-on-surface-variant': '#BCC9CB',
+        'dark-outline': '#869395',
+        'dark-outline-variant': '#3D494A',
+        'dark-inverse-surface': '#DEE3E4',
+        'dark-inverse-on-surface': '#2C3132',
+        'dark-inverse-primary': '#006971',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section': '64px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html[dir="rtl"] body { font-family: 'Cairo', 'Instrument Sans', sans-serif; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Mobile Header -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant px-gutter-md h-16 flex items-center justify-between gap-gutter-sm">
+      <a href="../accueil/Accueil.html" class="flex items-center shrink-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrD1Po5s_4VRmKc3WmnsH03hDeUW4UCApIZlZnBk4NOc4HwhKhXEoy4pirGNRLJCOslT3xk0HZa6XkzG41l4PgQSaPnsshvRLDlGe1sIBmMx7kDokli9eiS7SL2KsI26WoI1r9JZxv9RdypokNq5Bgfo5vzQMUptiaQcPIif0c2PgZkXcKpwp6oCM24F16jgmXyOO5a0TqzqIHzeajkmCYYBkDtsDGWllIr-ctnI4CK44S5jsnrQLh3leKQ" alt="Family Clinic" class="h-10 w-auto object-contain" data-stitch-original-src="478179b7e9ea2d8b===../../uploads/441711857_122106784178319691_38210618750-743b86.jpg">
+      </a>
+
+      <div class="flex items-center gap-gutter-sm">
+        <div role="group" aria-label="Langue" class="inline-flex items-center rounded-full bg-light-surface-container-low border border-light-outline-variant p-0.5">
+          <button type="button" data-lang-btn="fr" class="px-2 py-0.5 rounded-full font-label text-label-sm bg-light-primary text-light-on-primary">FR</button>
+          <button type="button" data-lang-btn="ar" class="px-2 py-0.5 rounded-full font-label text-label-sm text-light-secondary">AR</button>
+          <button type="button" data-lang-btn="en" class="px-2 py-0.5 rounded-full font-label text-label-sm text-light-secondary">EN</button>
+        </div>
+
+        <button id="mobile-menu-toggle" type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Menu" aria-expanded="false" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-secondary border border-light-outline-variant">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </header>
+
+    <div id="mobile-menu" hidden class="border-b border-light-outline-variant bg-light-surface px-gutter-md py-gutter-md">
+      <nav class="flex flex-col gap-gutter-xs">
+        <a href="../accueil/Accueil.html" class="px-gutter-md py-2 rounded-md bg-brand-turquoise-tint font-label text-label-lg text-light-primary">Accueil</a>
+        <a href="../services/ServicesMedicaux.html" class="px-gutter-md py-2 rounded-md font-label text-label-lg text-light-secondary">Services</a>
+        <a href="../a-propos/APropos.html" class="px-gutter-md py-2 rounded-md font-label text-label-lg text-light-secondary">À propos</a>
+        <a href="../contact/Contact.html" class="px-gutter-md py-2 rounded-md font-label text-label-lg text-light-secondary">Contact</a>
+        <a href="../rendez-vous/DemandeRendezVous.html" class="mt-2 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">Demander un rendez-vous</a>
+      </nav>
+    </div>
+
+    <main class="flex-1 flex flex-col">
+      <!-- Mobile Hero -->
+      <section class="px-gutter-md py-gutter-lg flex flex-col gap-gutter-md border-b border-light-outline-variant">
+        <div class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-brand-turquoise-tint border border-brand-turquoise-soft self-start">
+          <span class="material-symbols-outlined text-brand-turquoise text-[16px]" aria-hidden="true">verified_user</span>
+          <span class="font-label text-label-sm text-light-primary">Cabinet Dr Messad · Boufarik</span>
+        </div>
+
+        <h1 class="font-display text-display-lg-mobile text-light-on-surface text-balance">
+          Des soins médicaux attentifs pour toute votre famille
+        </h1>
+
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          Family Clinic vous accueille à Boufarik dans un cadre serein, humain et accessible pour chaque membre de votre foyer.
+        </p>
+
+        <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBlDwQ0WJzz8a5Iqk1hE6obIqWKf3qH3SfQg21i8myBrwJYn73mObJbakhu4qyNw8nVHlwO32TYYoCSdPGk9VmRFtG2nwpODOzLQM0AOA3uwQ95LJnX37rUHBkYHj9kgJTjE7s8P25kWuc20WYKPK-SPS56eFYPsr4se2IuncvvLxtrk5RdD_S_Mt3kmpxQSoZgYpdzz9zaf3axLVIaIzTh5f0a-fPzeS4cruDjMT_CAnyMHDNAW-PF6CfRaIQ" alt="Accueil lumineux de Family Clinic" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="0cf0c828e293a08a===../../images/hero_family_clinic.jpg">
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="../rendez-vous/DemandeRendezVous.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">calendar_month</span>
+            <span data-design-text-token="label-lg">Demander un rendez-vous</span>
+          </a>
+          <a href="https://wa.me/213560194129" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-surface border border-light-outline-variant text-light-secondary font-label text-label-lg">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+            <span>Contacter sur WhatsApp</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Mobile Quick Services -->
+      <section class="bg-light-surface-container-low px-gutter-md py-gutter-lg flex flex-col gap-gutter-md border-b border-light-outline-variant">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface">Services médicaux</h2>
+          <a href="../services/ServicesMedicaux.html" class="font-label text-label-sm text-light-primary">Tout voir</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <article class="p-gutter-md rounded-lg bg-light-surface border border-light-outline-variant flex items-start gap-gutter-md">
+            <div class="w-10 h-10 rounded-md bg-brand-turquoise-soft text-light-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">stethoscope</span>
+            </div>
+            <div>
+              <h3 class="font-title text-title-md text-light-on-surface">Consultation familiale</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Écoute et prise en charge attentive pour tous âges.</p>
+            </div>
+          </article>
+
+          <article class="p-gutter-md rounded-lg bg-light-surface border border-light-outline-variant flex items-start gap-gutter-md">
+            <div class="w-10 h-10 rounded-md bg-brand-turquoise-soft text-light-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">health_and_safety</span>
+            </div>
+            <div>
+              <h3 class="font-title text-title-md text-light-on-surface">Suivi &amp; prévention</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Contrôles réguliers et orientation médicale adaptée.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Mobile Contact Summary -->
+      <section class="px-gutter-md py-gutter-lg flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-lg-mobile text-light-on-surface">Infos pratiques</h2>
+        <div class="p-gutter-md rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-sm">
+          <div class="flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-light-primary text-[18px] mt-0.5" aria-hidden="true">location_on</span>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Face Pépinière Fertas, Boufarik, Blida</p>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-light-primary text-[18px]" aria-hidden="true">call</span>
+            <a href="tel:+213560194129" class="font-mono text-mono-md text-light-primary tabular-nums">+213 560 19 41 29</a>
+          </div>
+          <div class="flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-light-primary text-[18px] mt-0.5" aria-hidden="true">schedule</span>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Horaires à confirmer par le cabinet</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mobile Footer -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant px-gutter-md py-gutter-lg text-center">
+      <p class="font-body text-body-sm text-light-on-surface-variant">© 2026 Family Clinic — Dr Messad · Boufarik</p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const toggle = document.getElementById('mobile-menu-toggle');
+      const menu = document.getElementById('mobile-menu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', () => {
+          const isHidden = menu.hasAttribute('hidden');
+          if (isHidden) {
+            menu.removeAttribute('hidden');
+            toggle.setAttribute('aria-expanded', 'true');
+          } else {
+            menu.setAttribute('hidden', '');
+            toggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

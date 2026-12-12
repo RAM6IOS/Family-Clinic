@@ -1,0 +1,6 @@
+{
+  "name": "Family Clinic — Cabinet Médical Dr Messad",
+  "description": "Site web du Cabinet Médical Dr Messad (Family Clinic) à Boufarik, Blida : présentation du cabinet, services médicaux, demande de rendez-vous en ligne et contact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
